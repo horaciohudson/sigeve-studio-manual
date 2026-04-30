@@ -1,0 +1,64 @@
+.md-tabs {
+  position: relative;
+  padding-left: 2.2rem;
+  padding-right: 2.2rem;
+}
+
+.md-tabs .md-grid {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+}
+
+.md-tabs .md-tabs__list {
+  flex-wrap: nowrap;
+  width: max-content;
+}
+
+.tabs-scroll-btn {
+  position: absolute;
+  top: 50%;
+  z-index: 3;
+  width: 1.8rem;
+  height: 1.8rem;
+  border: 0;
+  border-radius: 999px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  display: none;
+  line-height: 1;
+  font-size: 0.8rem;
+  color: var(--md-default-fg-color);
+  background: var(--md-default-bg-color);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+.md-tabs.tabs-can-scroll .tabs-scroll-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tabs-scroll-btn-left {
+  left: 0.25rem;
+}
+
+.tabs-scroll-btn-right {
+  right: 0.25rem;
+}
+
+.tabs-scroll-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+@media screen and (max-width: 76.2344em) {
+  .tabs-scroll-btn {
+    display: none !important;
+  }
+
+  .md-tabs {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
