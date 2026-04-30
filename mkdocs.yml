@@ -1,6 +1,8 @@
 site_name: Manual de Operacao - Sigeve Studio
 site_description: Manual tecnico do sistema Studio de Modelagem
 site_author: Equipe Sigeve
+site_url: https://horaciohudson.github.io/sigeve-studio-manual/
+repo_url: https://github.com/horaciohudson/sigeve-studio-manual
 
 theme:
   name: material
